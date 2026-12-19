@@ -15,8 +15,14 @@ body {
   background: #fff7f3;
   font-size: 18px;
   line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
  
+main {
+  flex: 1;
+}
 h1,h2,h3 {
   font-family: Fraunces,serif;
   margin: 0;
