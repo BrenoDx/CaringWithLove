@@ -120,7 +120,7 @@ nav {
   border-radius: 40px;
   font-weight: 600;
   margin-top: 15px;
-  margin-bottom: 85px;
+  margin-bottom: 30px;
 }
  
 .btn:hover {
@@ -128,12 +128,6 @@ nav {
   text-decoration: none;
 }
  
-.photo {
-  flex: 1 1 300px;
-  aspect-ratio: 4/3;
-  border-radius: 240px 240px 24px 24px;
-  background: #f4d9cd url("foto.jpg") center/cover;
-}
  
 .block {
   padding-top: 80px;
@@ -151,6 +145,7 @@ nav {
   display: grid;
   grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
   gap: 24px;
+  margin-bottom: 45px;
 }
  
 .card {
@@ -178,15 +173,33 @@ nav {
 footer {
   background: #6b2d4a;
   color: #fff;
-  padding-top: 72px;
-  padding-bottom: 104px;
+  padding-top: 50px;
+  padding-bottom: 90px;
   display: flex;
   flex-direction: column;
   gap: 16px;
   align-items: center;
   text-align: center;
 }
- 
+
+.legal {
+  width: 100%;
+  max-width: 720px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 15px;
+  color: #f6e8ef;
+}
+
+.credit {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
 footer a {
   color: #fff;
   text-decoration: underline;
