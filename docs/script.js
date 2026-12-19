@@ -1,4 +1,4 @@
-const WHATSAPP = 1111
+const WHATSAPP = "447533843696"
 const MSG = {en: "Hello! I would like to know more about your elderly care.",
             pt: "Olá! Gostaria de saber mais sobre o cuidado para idosos."
 };
